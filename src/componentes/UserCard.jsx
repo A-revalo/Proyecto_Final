@@ -1,7 +1,7 @@
 export default function UserCard({ user, isCurrentUser = false }) {
   return (
     <div className={`bg-white p-4 rounded-lg shadow border-l-4 ${
-      isCurrentUser ? 'border-blue-500' : 'border-gray-300'
+      isCurrentUser ? 'border-green-500' : 'border-gray-300'
     }`}>
       <div className="flex items-center justify-between">
         <div>

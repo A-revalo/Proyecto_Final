@@ -277,37 +277,6 @@ export default function Dashboard() {
             </div>
           )}
         </div>
-
-        {/* Estadísticas */}
-        {tasks.length > 0 && (
-          <div className="card-pastel p-6 mt-6 animate-fade-in">
-            <h3 className="text-xl font-bold mb-4 text-gray-800">Estadísticas</h3>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
-              <div className="bg-pastel-blue/30 rounded-lg p-4">
-                <p className="text-2xl font-bold text-gray-800">{tasks.length}</p>
-                <p className="text-sm text-gray-600">Total</p>
-              </div>
-              <div className="bg-pastel-green/30 rounded-lg p-4">
-                <p className="text-2xl font-bold text-gray-800">
-                  {tasks.filter(t => t.completed).length}
-                </p>
-                <p className="text-sm text-gray-600">Completadas</p>
-              </div>
-              <div className="bg-pastel-yellow/30 rounded-lg p-4">
-                <p className="text-2xl font-bold text-gray-800">
-                  {tasks.filter(t => !t.completed).length}
-                </p>
-                <p className="text-sm text-gray-600">Pendientes</p>
-              </div>
-              <div className="bg-pastel-purple/30 rounded-lg p-4">
-                <p className="text-2xl font-bold text-gray-800">
-                  {tasks.filter(t => t.author === user.username).length}
-                </p>
-                <p className="text-sm text-gray-600">Mis tareas</p>
-              </div>
-            </div>
-          </div>
-        )}
       </main>
     </div>
   );

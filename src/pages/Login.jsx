@@ -19,7 +19,7 @@ export default function Login() {
   return (
     <div className="login-container-pastel">
       <div className="login-card-pastel animate-slide-in">
-        <h1 className="text-3xl font-bold text-center mb-8 text-pastel-purple">LISTA DE TAREAS</h1>
+        <h1 className="text-3xl font-bold text-center mb-8 text-pastel-violet">LISTA DE TAREAS</h1>
         <form onSubmit={handleSubmit} className="space-y-6">
           <div>
             <label className="form-label block text-sm font-medium text-gray-700 mb-2">
